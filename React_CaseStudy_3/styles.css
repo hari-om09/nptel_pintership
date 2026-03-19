@@ -1,0 +1,510 @@
+/* ==========================================
+   MEDIX PATIENT PORTAL - PROFESSIONAL DESIGN
+   Modern, Clean, Medical-Inspired Dashboard
+========================================== */
+
+/* CSS Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 0;
+  color: #202124;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Main Container */
+.medix-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Navigation Bar */
+nav {
+  background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%) !important;
+  padding: 1.5rem 2rem !important;
+  color: white !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  margin-bottom: 0 !important;
+}
+
+nav a {
+  color: white !important;
+  text-decoration: none !important;
+  font-weight: 500 !important;
+  font-size: 1.25rem !important;
+  transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+  opacity: 0.9;
+  text-decoration: none !important;
+}
+
+nav span {
+  opacity: 0.9;
+}
+
+/* Home/Dashboard Styles */
+.home-container {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 0;
+  min-height: calc(100vh - 120px);
+}
+
+.home-container h1 {
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: #1a73e8;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.home-container > p {
+  font-size: 1.125rem;
+  color: #5f6368;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #e8eaed;
+}
+
+.home-container h2 {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: #202124;
+  margin: 2rem 0 1.5rem;
+}
+
+.home-container h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #5f6368;
+  margin: 1.5rem 0 1rem;
+  padding-left: 0.75rem;
+  border-left: 4px solid #1a73e8;
+}
+
+/* Links */
+a {
+  color: #1a73e8;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+a:hover {
+  color: #1557b0;
+  text-decoration: underline;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #1a73e8;
+  transition: all 0.2s ease;
+}
+
+ul li:hover {
+  background: #e8f0fe;
+  padding-left: 1.5rem;
+  box-shadow: 0 2px 8px rgba(26, 115, 232, 0.15);
+}
+
+ul li a {
+  display: block;
+}
+
+/* Component Sections */
+.patient-list-section,
+.doctor-list-section,
+.navigation-section {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #e8eaed;
+  margin-top: 2rem;
+  transition: all 0.3s ease;
+}
+
+.patient-list-section:hover,
+.doctor-list-section:hover,
+.navigation-section:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #1a73e8;
+}
+
+.patient-list-section h3,
+.doctor-list-section h3,
+.navigation-section h3 {
+  color: #202124;
+  margin: 0 0 1.5rem 0;
+  border-left: none;
+  padding-left: 0;
+}
+
+/* Patient/Doctor Row Cards */
+.patient-row,
+.doctor-row {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 2px solid #e8eaed;
+  margin: 1rem 0;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.patient-row:hover,
+.doctor-row:hover {
+  border-color: #1a73e8;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.15);
+  transform: translateY(-2px);
+}
+
+.patient-row strong,
+.doctor-row strong {
+  color: #202124;
+  font-size: 1.125rem;
+}
+
+.patient-row a,
+.doctor-row a {
+  margin-left: 1rem;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+/* Buttons */
+button {
+  padding: 0.875rem 1.75rem;
+  background: #1a73e8;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(26, 115, 232, 0.3);
+  font-family: inherit;
+  margin-right: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+button:hover {
+  background: #1557b0;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.4);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(26, 115, 232, 0.3);
+}
+
+/* Detail Pages (Appointments, Consultations) */
+.appointment-details,
+.consultation-details {
+  background: #ffffff;
+  padding: 2.5rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.appointment-details {
+  border: 3px solid #4CAF50;
+}
+
+.consultation-details {
+  border: 3px solid #2196F3;
+}
+
+.appointment-details h2,
+.consultation-details h2 {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e8eaed;
+}
+
+.appointment-details h3,
+.consultation-details h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #202124;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  border-left: none;
+  padding-left: 0;
+}
+
+.appointment-details p,
+.consultation-details p {
+  font-size: 1.125rem;
+  color: #5f6368;
+  margin: 0.75rem 0;
+  line-height: 1.6;
+}
+
+.appointment-details strong,
+.consultation-details strong {
+  color: #202124;
+  font-weight: 500;
+}
+
+.appointment-details hr,
+.consultation-details hr {
+  border: none;
+  border-top: 2px solid #e8eaed;
+  margin: 2rem 0;
+}
+
+/* Error/Info Messages */
+.error-container,
+.info-container {
+  background: #ffffff;
+  padding: 3rem;
+  max-width: 700px;
+  margin: 4rem auto;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.error-container {
+  border: 3px solid #f44336;
+}
+
+.info-container {
+  border: 3px solid #ff9800;
+}
+
+.error-container h2 {
+  color: #f44336;
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.info-container h2 {
+  color: #ff9800;
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.error-container p,
+.info-container p {
+  color: #5f6368;
+  font-size: 1.125rem;
+  margin: 0.75rem 0;
+}
+
+/* Footer */
+footer {
+  background: #f8f9fa;
+  padding: 2.5rem !important;
+  margin-top: 0 !important;
+  border-top: 3px solid #e8eaed !important;
+}
+
+footer h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #202124;
+  margin-bottom: 1.5rem;
+}
+
+footer ul {
+  list-style: none;
+  padding-left: 1.5rem;
+}
+
+footer ul li {
+  background: none;
+  border-left: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  color: #5f6368;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+footer ul li:hover {
+  background: none;
+  padding-left: 0;
+  box-shadow: none;
+}
+
+footer ul li::before {
+  content: '✅';
+  margin-right: 0.75rem;
+}
+
+/* 404 Not Found */
+.not-found {
+  background: #ffffff;
+  padding: 4rem;
+  max-width: 600px;
+  margin: 4rem auto;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  border: 3px solid #f44336;
+}
+
+.not-found h1 {
+  color: #f44336;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.not-found p {
+  color: #5f6368;
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+/* Navigation Back Links */
+.back-links {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 2px solid #e8eaed;
+}
+
+.back-links a {
+  display: inline-block;
+  margin-right: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #f8f9fa;
+  border: 2px solid #e8eaed;
+  border-radius: 8px;
+  color: #1a73e8;
+  transition: all 0.2s ease;
+}
+
+.back-links a:hover {
+  background: #e8f0fe;
+  border-color: #1a73e8;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(26, 115, 232, 0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    padding: 1rem !important;
+  }
+
+  nav a {
+    font-size: 1rem !important;
+  }
+
+  .home-container {
+    padding: 1.5rem;
+  }
+
+  .home-container h1 {
+    font-size: 1.75rem;
+  }
+
+  .home-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .appointment-details,
+  .consultation-details {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  button {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 0.5rem;
+  }
+
+  .patient-list-section,
+  .doctor-list-section,
+  .navigation-section {
+    padding: 1.5rem;
+  }
+}
+
+/* Loading Animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loading {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f3f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #dadce0;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bdc1c6;
+}
+
+/* Focus Styles for Accessibility */
+*:focus-visible {
+  outline: 3px solid #1a73e8;
+  outline-offset: 2px;
+}
+
+/* Smooth Transitions */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
